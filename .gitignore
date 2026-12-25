@@ -1,3 +1,11 @@
 out/
 cache/
 broadcast/
+
+# Dependances Foundry installees localement
+lib/
+
+# Fichiers locaux generes pour la documentation
+output/
+__pycache__/
+build_project_guide.py
